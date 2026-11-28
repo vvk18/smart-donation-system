@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+ultralytics
+torch
+torchvision
+opencv-python-headless
+sqlalchemy
+psycopg2-binary
+python-multipart
+pydantic
+pydantic-settings
+python-dotenv
